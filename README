@@ -1,0 +1,12 @@
+# Class Assignments (Bioinformatics Linux Course)
+
+This folder contains Linux practice assignments from my undergraduate bioinformatics course.  
+These exercises helped me learn command-line fundamentals used in computational biology, including:
+
+- file navigation  
+- grep, cut, sort, wc  
+- pipelines  
+- permissions  
+- shell scripting  
+
+These files are included as practice materials to demonstrate my early Linux skills.
